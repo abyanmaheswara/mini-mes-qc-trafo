@@ -44,3 +44,11 @@ Langkah 1–3 sudah diuji pada database kosong. Konfigurasi aplikasi Laravel (`.
 - Pesan validasi masih bawaan Laravel (berbahasa Inggris).
 - PDF laporan adalah ekspor manual, bukan laporan real-time atau terjadwal.
 - Jangan menjalankan `migrate:fresh`; tabel QC dibuat dari skema SQL, bukan dari migrasi Laravel.
+
+## Dokumentasi
+
+- [Panduan teknis dan bukti](docs/DOKUMENTASI.md) membedakan data simulasi dari standar pabrik (`database/sample_data.sql:1–3`; `README.md:3`).
+- Form Laravel mencatat satu hasil per kiriman yang valid (`app/Http/Controllers/HasilUjiController.php:15–29`).
+- PostgreSQL menghitung status; Power BI membaca riwayat melalui view (`database/qc_schema.sql:41–46,81–92`; `docs/handoff-mini-mes-qc-2026-12-21.md:8–9`).
+- Hitung statis: 7 pengujian, 2 unit unik, 5 LULUS, 2 GAGAL (`database/sample_data.sql:5–21`; `database/qc_schema.sql:41–45`).
+- Empat kasus uji terdokumentasi; instalasi Laravel dari awal belum teruji (`README.md:29–38`).
