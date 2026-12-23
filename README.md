@@ -2,6 +2,10 @@
 
 Demo kecil sistem pencatatan hasil uji kualitas (QC) trafo: operator memilih nomor seri, memasukkan hasil uji, lalu melihat riwayatnya di dashboard tanpa menimpa hasil sebelumnya. **Semua nilai dan batas adalah simulasi**, bukan standar penerimaan pabrik.
 
+![Dashboard Power BI untuk hasil uji kualitas trafo simulasi](docs/dashboard-qc.png)
+
+Pratinjau dari [laporan PDF](docs/laporan/Dashboard_QC_Trafo.pdf), bukan tampilan data langsung.
+
 ## Alur
 
 1. Operator membuka `/hasil-uji`, memilih unit yang sudah terdaftar, dan mengisi tegangan (V).
